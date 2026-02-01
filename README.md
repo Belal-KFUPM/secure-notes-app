@@ -1,5 +1,3 @@
-# secure-notes-app
-
 # About the Project:
 
 A backend-first Secure Notes / Tasks Web API.
